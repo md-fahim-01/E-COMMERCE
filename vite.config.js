@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/E-COMMERCE/' // GitHub repo ka name (live repo)
+  base: '/E-COMMERCE/' // exactly repo name
 })
